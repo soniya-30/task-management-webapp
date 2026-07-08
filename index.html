@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- STYLE LINK -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+
+    <!-- Material Link  -->
+     <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <title>Document</title>
+</head>
+<body>
+    
+    <section class="header">
+        <div class="container">
+            <h1>Task Manager</h1>
+        </div>
+
+        <nav>
+            <div class="hamburger">
+                <i class="material-icons">menu</i>
+            </div>
+            <div class="filter nav-box">
+
+            <button class="fiter-btns" id="filter-all">All</button>
+            <button class="fiter-btns" id="filter-complete">Complete</button>
+            <button class="fiter-btns" id="filter-incomplete">Incomplete</button>
+        </div>
+        </nav>
+
+
+    </section>
+
+    <section class="add-task">
+        <input type="text" id="task-input" name="task-name" placeholder="Enter Task...">
+        <button id="addTask-btn">Add Task</button>
+        <!-- <button id="clear-everything">clear</button> -->
+    </section>
+
+    <section class="display-task">
+
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
